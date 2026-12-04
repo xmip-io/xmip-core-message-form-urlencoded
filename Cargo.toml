@@ -3,7 +3,7 @@ name = "xmip-core-message-form-urlencoded"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-repository = "https://github.com/IlleNilsson/xmip-core-message-form-urlencoded"
+repository = "https://github.com/xmip-io/xmip-core-message-form-urlencoded"
 description = "Form-urlencoded shape: key=value pairs decoded into one part per key, no announced type. A xmip-core-message technology."
 publish.workspace = true
 
