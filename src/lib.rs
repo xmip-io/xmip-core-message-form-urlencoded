@@ -166,10 +166,7 @@ mod tests {
         assert_eq!(by_media.map(Shape::technology), Some("form-urlencoded"));
         let by_look = message::choose(&shapes, &stream(b"a=1&b=2", None)).expect("held");
         assert_eq!(by_look.map(Shape::technology), Some("form-urlencoded"));
-        assert!(
-            message::choose(&shapes, &stream(b"plain words", None))
-                .expect("held")
-                .is_none()
-        );
+        let nothing = message::choose(&shapes, &stream(b"plain words", None)).expect("held");
+        assert_eq!(nothing.map(Shape::technology), None);
     }
 }
